@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Itamed",
+  "description": "Consultas médicas, especialidades, fisioterapia e exames diagnósticos integrados em um só endereço.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
